@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>ALL STUDENTS DATA </h1>
+    {% if stu %}
+    <h1>list : 
+        <ul>
+            {% for student  in stu  %}
+            <li>{{student.name}} - {{student.roll}}</li>
+            {% endfor %}
+        </ul>
+    </h1>
+    {% else %}
+    <h2>no data</h2>
+    {% endif %}
+</body>
+</html>

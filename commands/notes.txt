@@ -1,0 +1,21 @@
+there are different commands
+1 - > python3 manage.py runserver (to run a server)
+2 --> python3 manage.py shell. (it will open the shell you can do whatever you want same as we do in original python file)
+3 --> python3 manage.py check (ye check karke batega agar project me koi issue he to)
+4 --> python3 manage.py sqlmigrate blog 0001 (ye batega ki sql wali file me kya kya h)
+5 --> python3 manage.py flush (agar database reset karna he to schema to rakhte hue)
+6 --> python3 manage.py createsuperuser 
+7 --> python3 manage.py collectstatic (ye saari static files ek jagh laake deta h )
+8 --> python3 manage.py test (ye unit testing ki report generate karta h )
+9 --> python3 manage.py dumpdata blog.post (jo data hoga terminal par dikha dega)
+10 --> python3 manage.py inspectdb (jitne models he saare dikh jayege)
+
+
+// these are the commands of django_extensions
+
+1 --> python manage.py admin_generator blog (this is the command which generate the code that need to be register oon admin.py for the respective model)
+2 --> python manage.py --help (is command se jitni extension commands hoti he saari dekh sakte ho)
+3 --> python manage.py runserver_plus (erros aur deetail me dikhte h)
+4 --> python3 manage.py shell_plus. (isse import karne ka jhanjat nahi rehta)
+5 --> python3 manage.py show_urls. (it shows all the urls you have in this project)
+6 --> https://django-debug-toolbar.readthedocs.io/en/latest/installation.html?utm_source=chatgpt.com.    usue this link to use debug toolbar

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Simple Django Template</title>
+		<style>
+			body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin: 40px; color: #111; }
+			header { margin-bottom: 24px; }
+			h1 { font-size: 28px; margin: 0 0 8px 0; }
+			p.lead { color: #555; margin-top: 0; }
+			footer { margin-top: 36px; color: #666; font-size: 14px; }
+		</style>
+	</head>
+	<body>
+		<header>
+			<h1>Welcome to the {{cname}}</h1>
+			<p class="lead">A minimal HTML template for Django views.</p>
+		</header>
+
+		<main>
+			<section>
+				<h2>About this page</h2>
+				<p>This is a simple static HTML document placed at <strong>template/course/templates/course/django.html</strong> to be used by a Django view.</p>
+			</section>
+
+			<section>
+				<h2>Usage</h2>
+				<p>Render this template from your view with <code>render(request, 'course/django.html')</code>.</p>
+			</section>
+		</main>
+
+		<footer>
+			&copy; 2026 Simple Template
+		</footer>
+	</body>
+</html>
+

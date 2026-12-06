@@ -1,0 +1,15 @@
+{% extends "book/base.html" %}
+{% block title %}Book form{% endblock %}
+
+{% block content %}
+<form action="" method='POST' novalidate>
+    {% csrf_token %}
+    {{form.as_p}}
+    <input type="submit">
+</form>
+{% if messages %}
+{% for message in messages %}
+{{message}}
+{% endfor %}
+ {% endif %}
+{% endblock %}

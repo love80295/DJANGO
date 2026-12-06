@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% comment %} <h1> django twmplate </h1>
+    {% comment %} <h2> name  : {{name}}   </h2> {% endcomment %}
+    {% comment %} <h2> duration : {{du}} </h2> {% endcomment %}
+     {% comment %} <h1> filters </h1>
+
+         <h3> name : {{nm | upper}}
+        <h3> description : {{des|truncatewords:3}}
+      <h3> description : {{des|upper|truncatewords:3}} {% endcomment %}
+
+      {% comment %} <h1> date and time </h1>
+      <h3> {{dt}} </h3>
+      <h3> {{dt|date:'D d M Y'}} </h3> {% endcomment %}
+
+      {% comment %} <h1> float format </h1>
+      <h3> {% endcomment %}
+      {% comment %} <h2> if tag </h2>
+      {%if nm%}
+      <h3> this will run </h3>
+      {% endif %}
+      <h2> if else  tag </h2>
+
+
+      {%if nm|length < 3%}
+      <h3> this will run </h3>
+      {% else %}
+      <h2> jbgfjberhbjfer </h2>
+      {%endif%}
+
+      <h2> else if </h2>
+
+       {% if nm|length < 3 %}
+      <h3> this will run </h3>
+      {% elif nm|length > 3 %}
+      <h2> jbgfjberhbjfer </h2>
+      {% else %} 
+      <h4> nothing </h4>
+      {% endif %} {% endcomment %}
+</body>
+</html>

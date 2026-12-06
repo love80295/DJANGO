@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Information</title>
+
+    <style>
+        table, th, tr, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+        }
+
+        th {
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h3>Student Information</h3>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Phone</th>
+            <th>Active</th>
+            <th>Date of Birth</th>
+            <th>Created At</th>
+        </tr>
+
+        {% for student in student %}
+        <tr>
+            <td>{{ student.id }}</td>
+            <td>{{ student.name }}</td>
+            <td>{{ student.email }}</td>
+            <td>{{ student.age }}</td>
+            <td>{{ student.gender }}</td>
+            <td>{{ student.phone }}</td>
+            <td>{{ student.is_active }}</td>
+            <td>{{ student.date_of_birth }}</td>
+            <td>{{ student.created_at }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td colspan="9">No students found</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+</body>
+</html>
